@@ -1,0 +1,79 @@
+/* Style global */
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.logo-banner {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 30px;
+padding: 20px 10px;
+/* background-color: #f8f9fa; Couleur de fond */
+flex-wrap: wrap; /* Permet de passer sur plusieurs lignes si nécessaire */
+}
+
+.logo-item img {
+width: 100px;
+height: auto;
+object-fit: contain;
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.logo-item:hover img {
+transform: scale(1.1);
+opacity: 0.8;
+}
+
+/* trais*/
+.logo-banner {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px; /* Ajustez cet espace selon vos préférences */
+    margin-bottom: 0; /* Supprime la marge par défaut en dessous */
+    margin-top: 0; /* Supprime la marge par défaut au dessus */
+    border: none; /* Supprime la bordure autour du trait */
+}
+
+.logo-item {
+    text-align: center;
+}
+
+.logo-image {
+    display: block;
+    margin: 0 auto;
+}
+
+.full-width-line {
+    /* width: 100%; */
+    /* border: 1px solid black; Ajustez la couleur et l'épaisseur du trait selon vos préférences */
+    /* margin-top: 20px; Ajoute un espace entre les logos et le trait */
+    background-color: #f8f9fa; /* Couleur de fond */
+    color: #f8f9fa;
+    
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+        .logo-banner {
+            gap: 20px;
+        }
+
+        .logo-item img {
+            width: 80px;
+        }
+        }
+
+        @media (max-width: 480px) {
+        .logo-banner {
+            gap: 15px;
+        }
+
+        .logo-item img {
+            width: 60px;
+        }
+    }

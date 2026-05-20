@@ -1,0 +1,193 @@
+
+.collections-container {
+    display: flex;
+    /* justify-content: space-around; */
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 70px;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+
+  /* Individual collection content */
+.collection-content {
+    position: relative;
+    /* width: 300px;
+    height: 400px; */
+    width: 450px;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 0px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    width: 30%;
+}
+
+/* effet zoom bloc images*/
+/*.collection-content:hover {
+    transform: scale(1.05);
+} */
+
+  /* Image styling */
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    /* height: 100%; */
+    overflow: hidden;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.1); /* Zoom effect images*/
+}
+
+  /* Overlay for text and button */
+.img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    /* opacity: 0; */
+    transition: opacity 0.3s ease;
+}
+
+.image-wrapper:hover .img-overlay {
+    opacity: 1;
+}
+
+  /* Overlay text */
+.img-overlay h2 {
+    /* font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center; */
+
+    color: #fff;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    pointer-events: none; /* Le texte ne bloque pas le clic */
+}
+
+  /* Overlay button */
+.img-overlay button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 0px;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+
+    /* display: inline-block;
+    padding: 13px 20px;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    background: transparent;
+    border: 1px solid #e1e1e1;
+    font: 12px/1.2 "Oswald", sans-serif;
+    letter-spacing: 0.4em;
+    text-align: center;
+    text-indent: 2px;
+    text-transform: uppercase;
+    transition: color 0.1s linear 0.05s; */
+
+}
+
+.img-overlay button::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #e1e1e1;
+    z-index: 1;
+    opacity: 0;
+    transition: height 0.2s ease, top 0.2s ease, opacity 0s linear 0.2s;
+}
+
+.img-overlay button:hover {
+    background: white;
+    color: black;
+}
+
+.img-overlay button a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* BOUTON TEST */
+
+/* .img-overlay button {
+    display: inline-block;
+    padding: 13px 20px;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    background: transparent;
+    border: 1px solid #e1e1e1;
+    font: 12px/1.2 "Oswald", sans-serif;
+    letter-spacing: 0.4em;
+    text-align: center;
+    text-indent: 2px;
+    text-transform: uppercase;
+    transition: color 0.1s linear 0.05s;
+}
+
+.img-overlay button::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #e1e1e1;
+    z-index: 1;
+    opacity: 0;
+    transition: height 0.2s ease, top 0.2s ease, opacity 0s linear 0.2s;
+}
+
+.img-overlay::after {
+    transition: border 0.1s linear 0.05s;
+}
+
+.img-overlay-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.img-overlay:hover {
+    color: #373737;
+    transition: color 0.1s linear 0s;
+    }
+
+.img-overlay:hover::before {
+    top: 0;
+    height: 100%;
+    opacity: 1;
+    transition: height 0.2s ease, top 0.2s ease, opacity 0s linear 0s;
+}
+
+.img-overlay:hover::after {
+    border-color: #373737;
+    transition: border 0.1s linear 0s;
+} */

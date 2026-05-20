@@ -1,0 +1,167 @@
+body {
+    font-family: 'Lato', sans-serif;
+    font-size: 120%;
+    
+  }
+  
+  // texte categorie
+  // .TextCategorie { 
+  //   position: absolute; 
+  //   top: 0; 
+  //   width: 100%; 
+  //   text-align: center; 
+  //   background-color: rgba(255, 255, 255, 0.8); 
+  //   padding: 10px; 
+  //   z-index: 2; /* Assurez-vous que le texte est au-dessus des images */ 
+  // } 
+
+  .TextCategorie { 
+    display: flex; 
+    // justify-content: space-between; 
+    align-items: center; 
+    width: 100%; 
+    // padding: 10px; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    z-index: 1; 
+    text-align: center; 
+    position: sticky; /* Use sticky to keep it at the top */ 
+    top: 10px; 
+  }
+
+  .TextCategorie p { 
+    margin: 0; 
+    font-size: 25px; 
+    font-weight: bold;
+  } 
+  
+  .TextCategorie a { 
+    display: inline-block; 
+    margin: 20px; 
+    color: rgb(0, 0, 0); 
+    text-decoration: underline; 
+  }
+
+  // .textTendances{
+  //   padding-right: 5px;
+  //   margin-right: 10px;
+  // }
+
+  .container {
+    margin: 80px;
+    margin-top: 20px;
+    position: relative;  //position texte categorie 
+  }
+  
+  // taille texte bas images
+  .product-name {
+    font-size: 26px; // Taille de texte par défaut
+    font-weight: normal; // Style de texte par défaut
+    margin-left: 7%;
+  
+    // Redimensionner le texte en fonction de la largeur de l'écran
+    @media (max-width: 1200px) {
+      font-size: 14px;
+    }
+  
+    @media (max-width: 992px) {
+      font-size: 12px;
+    }
+  
+    @media (max-width: 768px) {
+      font-size: 10px;
+    }
+  
+    // Ajoutez des classes personnalisées pour des redimensionnements spécifiques
+    &.large-text {
+      font-size: 24px;
+    }
+  
+    &.small-text {
+      font-size: 8px;
+    }
+  }
+  
+  .product-container {
+    flex: 1;
+    // display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    margin-top: 50px; /* Ajoutez un espace en haut pour le texte */
+  }
+  
+  .product-container:not(:last-child) {
+    margin-bottom: 20px;
+  }
+  
+  .product-container .product-images {
+    transition: all 750ms;
+    display: flex;
+    width: 180%;
+    margin-left: 0;
+  }
+  
+  .product-container .product-images img {
+    // min-width: 50%;
+    width: auto; // par défaut, ajuste automatiquement la largeur 
+    height: auto; // par défaut, ajuste automatiquement la hauteur 
+    min-width: 30%; // vous pouvez modifier cette valeur pour la largeur minimale 
+    max-width: 70%; // vous pouvez modifier cette valeur pour la largeur maximale 
+    min-height: 40%; // vous pouvez ajouter cette propriété pour la hauteur minimale 
+    max-height: 30%; // vous pouvez ajouter cette propriété pour la hauteur maximale
+    margin-bottom: 20px;
+  }
+  
+  .product-container:hover .product-images {
+    margin-left: -100%;
+  }
+  
+  .product-container .product-see-details {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+    opacity: 0;
+    transition: all 100ms;
+    font-size: 14px;
+  }
+  
+  .product-container .product-see-details .material-icons {
+    margin-right: 8px;
+  }
+  
+  .product-container:hover .product-see-details {
+    opacity: 1;
+  }
+  
+  .product-container .product-new {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    padding: 5px;
+    background-color: black;
+    color: white;
+  }
+  
+  @media only screen and (min-width: 768px) {
+    .container {
+      display: flex;
+      flex-wrap: wrap; //texte
+    }
+  
+    .product-container:not(:last-child) {
+      margin-bottom: 0;
+      margin-right: 40px;
+    }
+  
+    .product-container .product-images img {
+      max-width: 50%;
+    }
+  }
+  
