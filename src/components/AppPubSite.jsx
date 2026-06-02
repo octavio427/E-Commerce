@@ -17,6 +17,7 @@ function AppPubSite() {
 
     return (
         <div>
+            <hr className="full-width-line" />
             <div className="logo-banner">
                 {logos.map((logo, index) => (
                     <a

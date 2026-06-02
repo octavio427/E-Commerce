@@ -31,7 +31,7 @@ const NavBar = () => {
                 </nav>
 
                 {/* Titre central */}
-                <div className="menu-bar__title">Apparel</div>
+                <div className="menu-bar__title">Prisker</div>
 
                 {/* Actions à droite */}
                 <div className="menu-bar__actions">

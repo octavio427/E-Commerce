@@ -27,7 +27,7 @@ function App() {
       {/* <Contents/> */}
       <AppBandeauInfo/>
       <AppPubArticles/>
-      <AppPubBandeau/>
+      {/* <AppPubBandeau/> */}
       <AppPubSite/>
       <AppNewsLettre/>
       <Footer/>
